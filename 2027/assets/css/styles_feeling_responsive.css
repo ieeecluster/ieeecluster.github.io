@@ -2277,6 +2277,11 @@ meta.foundation-mq-topbar {
     background: #041E42
 }
 
+.top-bar-section ul.left > li:last-child,
+.top-bar-section ul.left > li:nth-last-child(2).divider {
+    display: none
+}
+
 .top-bar-section ul li>a {
     display: block;
     width: 100%;
@@ -6452,7 +6457,22 @@ body.video cite {
 }
 
 #masthead {
-    background-color: #041E42
+    background-color: #fff;
+    height: auto
+}
+
+#masthead > div:nth-child(2) {
+    height: 60vh !important;
+    overflow: hidden
+}
+
+#masthead > div:nth-child(2) img {
+    display: block;
+    width: 100% !important;
+    height: 100%;
+    min-width: 0 !important;
+    object-fit: cover;
+    object-position: center top !important
 }
 
 #masthead-no-image-header {
@@ -6481,7 +6501,7 @@ body.video cite {
         display: none
     }
     #masthead {
-        height: 200px
+        height: auto
     }
     #masthead-with-pattern {
         padding: 15px 0
@@ -6504,7 +6524,7 @@ body.video cite {
         margin-top: 60px
     }
     #masthead {
-        height: 280px
+        height: auto
     }
     #masthead-with-pattern {
         padding: 20px 0
@@ -6523,7 +6543,7 @@ body.video cite {
         margin-top: 80px
     }
     #masthead {
-        height: 310px
+        height: auto
     }
     #masthead-with-pattern {
         padding: 30px 0
@@ -6542,7 +6562,7 @@ body.video cite {
         margin-top: 110px
     }
     #masthead {
-        height: 380px
+        height: auto
     }
     #masthead-with-pattern {
         padding: 45px 0
